@@ -30,5 +30,4 @@ I am also fairly confident in
 
 I'm looking forward to learn different languages, like Go, Java.
 
-Many of my earlier codes are partially vibe-coded, but I try to use much less AI in my development lately, as I'm still learning after all.  
-*(For `simpleNextNode`, I wrote all of my own code!)* **Thank you for visiting!**
+**Thank you for visiting!**
